@@ -203,7 +203,7 @@ with st.sidebar:
 df_malla, df_pareto, knee = correr_optimizacion(n_t, n_eps, m_dot, S_in, Cp, Ea, k0_actual, tau)
 op = evaluar_hds(Tin_op, eps_op, m_dot, S_in, Cp, Ea, k0_actual, tau)
 
-st.title("Optimizacion Multiobjetivo - Unidad HDS")
+st.title("Variación de parámetros en una unidad de hidrodesulfuración (HDS)")
 st.caption("Modelo simplificado de hidrodesulfuracion de nafta (E-101, H-101, R-101, V-101, K-101).")
 
 if op["factible"]:
